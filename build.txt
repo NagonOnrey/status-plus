@@ -1,0 +1,7 @@
+displayName = Status+
+author = Nagon Onrey
+homepage = https://tmodloader.net/
+hideCode = false
+hideResources = false
+includeSource = true
+version = 0.1

@@ -1,0 +1,218 @@
+# This file will automatically update with entries for new content after a build and reload.
+
+Items: {
+	ShadowCurseHood: {
+		SetBonus: Attacks apply a permanently stacking debuff.
+		DisplayName: Shadow Curse Hood
+		Tooltip: 20% increased debuff damage.
+	}
+
+	ShadowCurseBreastplate: {
+		DisplayName: Shadow Curse Breastplate
+		Tooltip:
+			'''
+			40% increased debuff duration
+			Increase your maximum stacks of debuffs by 1
+			'''
+	}
+
+	ShadowCurseLeggings: {
+		DisplayName: Shadow Curse Leggings
+		Tooltip: 15% increased movement speed
+	}
+
+	PoisonArrow: {
+		DisplayName: Poison Arrow
+		Tooltip: Inflicts target with Poisoned
+	}
+
+	Caduceus: {
+		DisplayName: Caduceus
+		Tooltip: Heal for 5% of the damage dealt by debuffs
+	}
+
+	CursedCandle: {
+		DisplayName: Cursed Candle
+		Tooltip: 50% increased debuff damage
+	}
+
+	Intensifier: {
+		DisplayName: Intensifier
+		Tooltip: Increase your maximum stacks of debuffs by 1
+	}
+
+	OuroborosCharm: {
+		DisplayName: Ouroboros Charm
+		Tooltip:
+			'''
+			You may only apply a single debuff
+			200% increased debuff damage
+			'''
+	}
+
+	SpectralScimitar: {
+		DisplayName: Spectral Scimitar
+		Tooltip: Applies shadowflame, frostburn, and venom on hit
+	}
+
+	AlchemistsFlail: {
+		DisplayName: Alchemists Flail
+		Tooltip: Swinging brews a poison, venom, then holy flame concotion
+	}
+
+	RainbowConnection: {
+		DisplayName: Rainbow Connection
+		Tooltip: Applies a debuff based on colour
+	}
+
+	SadistsMark: {
+		DisplayName: Sadists Mark
+		Tooltip: Increase damage by 5% for each type of debuff on target
+	}
+
+	TimeDilator: {
+		DisplayName: Time Dilator
+		Tooltip:
+			'''
+			Double debuff damage
+			Halve debuff duration
+			'''
+	}
+
+	AtomDestabiliser: {
+		DisplayName: Atom Destabiliser
+		Tooltip:
+			'''
+			Applies an infinitely stacking high-damage debuff
+			[c/AAAAAA:Don't miss.]
+			'''
+	}
+
+	SpearOfAges: {
+		DisplayName: Spear Of Ages
+		Tooltip: Instantly procs all potential debuff damage on hit
+	}
+
+	BarbArianHelmet: {
+		DisplayName: Barb-Arian Helmet
+		Tooltip: 8% increased melee speed and damage
+		SetBonus: True melee attacks apply bleed
+	}
+
+	BarbArianBreastplate: {
+		DisplayName: Barb-Arian Breastplate
+		Tooltip: 20% increased debuff duration
+	}
+
+	BarbArianLeggings: {
+		DisplayName: Barb-Arian Leggings
+		Tooltip:
+			'''
+			5% increased movement speed
+			10% increased debuff damage
+			'''
+	}
+
+	Moss: {
+		DisplayName: Moss
+		Tooltip: 100% increased debuff duration
+	}
+
+	Justice: {
+		DisplayName: Justice
+		Tooltip: Fires arrows of holy flames
+	}
+
+	ChronalCompressor: {
+		DisplayName: Chronal Compressor
+		Tooltip:
+			'''
+			Double debuff damage
+			Halve debuff duration
+			Increase your maximum stacks of debuffs by 1
+			'''
+	}
+
+	CursedMoss: {
+		DisplayName: Cursed Moss
+		Tooltip:
+			'''
+			80% increased debuff duration
+			40% increased debuff damage
+			'''
+	}
+
+	PlaguelordsVial: {
+		DisplayName: Plaguelords Vial
+		Tooltip: Debuffs spread on enemy death
+	}
+
+	Punisher: {
+		DisplayName: Punisher
+		Tooltip: Does increased damage for each type of debuff on the enemy
+	}
+}
+
+Buffs: {
+	Superfire: {
+		DisplayName: Superfire
+		Description: Mods.StatusTesting.Buffs.Superfire.Description
+	}
+
+	Superfreeze: {
+		DisplayName: Superfreeze
+		Description: Mods.StatusTesting.Buffs.Superfreeze.Description
+	}
+
+	StackDebuff: {
+		Description: Mods.StatusTesting.Buffs.StackDebuff.Description
+		DisplayName: Stack Debuff
+	}
+
+	BleedingOut: {
+		DisplayName: Bleeding Out
+		Description: Mods.StatusTesting.Buffs.BleedingOut.Description
+	}
+
+	ShadowCurse: {
+		DisplayName: Shadow Curse
+		Description: Mods.StatusTesting.Buffs.ShadowCurse.Description
+	}
+
+	HolyFlames: {
+		DisplayName: Holy Flames
+		Description: Mods.StatusTesting.Buffs.HolyFlames.Description
+	}
+
+	Bloodied: {
+		DisplayName: Bloodied
+		Description: Mods.StatusTesting.Buffs.Bloodied.Description
+	}
+
+	Destabilised: {
+		DisplayName: Destabilised
+		Description: Mods.StatusTesting.Buffs.Destabilised.Description
+	}
+}
+
+Projectiles: {
+	SparklingBall.DisplayName: Sparkling Ball
+	SadistBall.DisplayName: Sadist Ball
+	FreezeProjectile.DisplayName: Freeze Projectile
+	StackProjectile.DisplayName: Stack Projectile
+	TimeSpearProjectile.DisplayName: Time Spear Projectile
+	RefreshStackProjectile.DisplayName: Refresh Stack Projectile
+	ShadowCurseProjectile.DisplayName: Shadow Curse Projectile
+	SweetBall.DisplayName: Sweet Ball
+	SweetWave.DisplayName: Sweet Wave
+	ExampleFlailProjectile.DisplayName: Example Flail Projectile
+	StatusAdvancedFlailProjectile.DisplayName: Status Advanced Flail Projectile
+	PoisonArrowProjectile.DisplayName: Poison Arrow Projectile
+	PenguinMissiles.DisplayName: Penguin Missiles
+	RainbowConnectionWave.DisplayName: Rainbow Connection Wave
+	AlchemistsFlailProjectile.DisplayName: Alchemists Flail Projectile
+	AtomDestabiliserProjectile.DisplayName: Atom Destabiliser Projectile
+	SpearOfAgesProjectile.DisplayName: Spear Of Ages Projectile
+	HolyArrowProjectile.DisplayName: Holy Arrow Projectile
+	StatusMarker.DisplayName: Status Marker
+}

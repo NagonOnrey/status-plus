@@ -1,0 +1,21 @@
+A rework of damaging status effects to make them more significant. Also a small collection of items (15) to interact and support them. 
+
+Lifesteal from debuffs? Spreading debuffs? Infinitely stacking debuffs? More? Check, check, and check. 
+
+Debuffs are now:
+- Stackable (base limit of 2)
+- Applied independently by each player
+
+Stacks fall off independently, with some exceptions. 
+
+Specific Debuff Information
+- Cursed Inferno: Refresh on application
+- Poison/Venom Debuffs: Base 4 stacks limit
+- Bloodied: Refresh on application
+- Holy Flames: Lifesteals
+- Shadow Curse: Permanent. Infinite stack limit
+- Destabilised: Infinite stack limit. Refresh on application
+
+This had to be implemented in a very janky way and so there are almost certainly bugs, especially in multiplayer. 
+
+Will not be compatible with damaging status effects from other mods either.
